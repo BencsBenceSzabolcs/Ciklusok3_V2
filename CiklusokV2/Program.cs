@@ -63,13 +63,7 @@ class Program
         if (nagyobb90Db > 0)
         {
             Console.WriteLine("90-nél nagyobb számok:");
-            for (int i = 0; i < nagyobb90Lista.Count; i++)
-            {
-                Console.Write(nagyobb90Lista[i]);
-                if (i < nagyobb90Lista.Count - 1)
-                    Console.Write(", ");
-            }
-            Console.WriteLine();
+            Console.WriteLine(string.Join(", ", nagyobb90Lista));
         }
     }
 }
